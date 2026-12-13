@@ -14,5 +14,5 @@ GreenTrail Outdoors experienced stagnant returns on in-store promotions across 2
 - **Suburban Stores ($0 net post-promo weekly lift):** Gains from Special Events (+$7,000) and Discounts (+$2,000) were completely offset by a -$9,000 post-BOGO sales contraction, indicating forward-buying rather than sustained demand.
 
 ## Repository Contents
-- `GreenTrail_Promotional_Analysis.xlsx` — Store dataset, engineered metrics, and PivotTable breakdowns
-- `GreenTrail_Strategy_Presentation.pdf` — Executive slide deck and strategic recommendations for leadership
+- `GreenTrail_Promotional_Analysis.xlsx` -> Store dataset, engineered metrics, and PivotTable breakdowns
+- `GreenTrail_Strategy_Presentation.pdf` -> Executive slide deck and strategic recommendations for leadership
